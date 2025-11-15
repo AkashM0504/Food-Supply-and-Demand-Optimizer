@@ -1,0 +1,11 @@
+# Ignore Python environment files
+__pycache__/
+
+# Ignore Jupyter-specific files
+.ipynb_checkpoints/
+
+# Ignore static plots directory (if too large or temporary)
+static/plots/
+
+# Ignore the model columns file (the main .pkl is handled by LFS, but this is good practice)
+models/model_columns.pkl
